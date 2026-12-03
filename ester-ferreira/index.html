@@ -575,7 +575,7 @@ footer{background:var(--cafe);color:rgba(244,240,231,.55);padding:34px max(5vw,2
 <!-- 2 ORIGEM -->
 <section id="origem" class="neutral" data-scrub="origem" data-nav="Contexto" data-neutral>
   <div class="pin">
-    <p class="story" id="story">Antes de ser especialista, Ester também conviveu com as estrias. Procurou tratamento perto de casa e não encontrou. Na busca, conheceu a Bárbara e foi até ela para se habilitar. Voltou com mais do que uma profissão. Voltou com uma missão.</p>
+    <p class="story" id="story">Antes de ser especialista, Ester também conviveu com as estrias. Procurou tratamento e não encontrou. Até que decidiu se habilitar. Não por uma profissão, mas por uma missão: ajudar mulheres que passam pelo que ela passou.</p>
     <div class="oFoot"><span class="k">A origem</span></div>
   </div>
 </section>
@@ -901,7 +901,7 @@ const disc=$('#disc'),ihint=$('#ihint'),cv=$('#cv'),rvTxt=$('#rvTxt');
 
 /* ORIGEM */
 const story=$('#story');
-story.innerHTML=story.textContent.split(' ').map(w=>`<span class="w${['paciente.','missão.','profissão.'].includes(w)?' g':''}">${w}</span>`).join(' ');
+story.innerHTML=story.textContent.split(' ').map(w=>`<span class="w${['missão:','profissão,'].includes(w)?' g':''}">${w}</span>`).join(' ');
 const words=$$('#story .w');
 
 /* MERCADO */
