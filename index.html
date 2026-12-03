@@ -575,12 +575,12 @@ footer{background:var(--cafe);color:rgba(244,240,231,.55);padding:34px max(5vw,2
 <!-- 2 ORIGEM -->
 <section id="origem" class="neutral" data-scrub="origem" data-nav="Contexto" data-neutral>
   <div class="pin">
-    <p class="story" id="story">Antes de ser especialista, Ester foi paciente. Tinha estrias, procurou ajuda perto de casa e não encontrou. Achou o caminho em São Paulo, viu a própria pele mudar e voltou com mais do que uma profissão. Voltou com uma missão.</p>
+    <p class="story" id="story">Antes de ser especialista, Ester também conviveu com as estrias. Procurou tratamento e não encontrou. Até que decidiu se habilitar. Não por uma profissão, mas por uma missão: ajudar mulheres que passam pelo que ela passou.</p>
     <div class="oFoot"><span class="k">A origem</span></div>
   </div>
 </section>
 <section class="quote neutral" data-neutral>
-  <p class="big rv">“Eu tratei as minhas. Agora cuido das <span class="sc">suas</span>.”</p>
+  <p class="big rv">“Eu conheço essa marca. Agora cuido das <span class="sc">suas</span>.”</p>
   <div class="k rv d2">A frase-síntese da marca</div>
 </section>
 
@@ -608,9 +608,9 @@ footer{background:var(--cafe);color:rgba(244,240,231,.55);padding:34px max(5vw,2
       <div><div class="k rv" style="color:var(--argila)"><i>02</i> Para quem</div><h2 class="big rv">Público-alvo.</h2><p class="rv d1" style="margin:18px 0 0;font-size:clamp(16px,1.4vw,20px);color:#8A8A8A">Mulheres que deixaram de viver por causa das marcas.</p></div>
     </div>
     <div class="stats rv">
-      <div><b>22–37</b><span>anos de idade</span></div>
+      <div><b>22–45</b><span>anos de idade</span></div>
       <div><b>A/B</b><span>pagam por resultado e segurança</span></div>
-      <div><b>Instagram</b><span>onde descobrem e decidem</span></div>
+      <div><b>Instagram</b><span>e Google: onde descobrem e decidem</span></div>
       <div><b>WhatsApp</b><span>onde agendam</span></div>
     </div>
     <div class="personas rv">
@@ -620,7 +620,7 @@ footer{background:var(--cafe);color:rgba(244,240,231,.55);padding:34px max(5vw,2
         <h3>Camila</h3><div class="meta">29 anos · advogada · a que se escondeu por anos</div>
         <div class="tabs" role="tablist"><button role="tab" aria-selected="true" data-t="0">História</button><button role="tab" aria-selected="false" data-t="1">Como decide</button><button role="tab" aria-selected="false" data-t="2">Precisa ouvir</button></div>
         <div class="tp">Estrias brancas nos quadris e coxas desde a adolescência. Usa maiô ou short na praia. Já tentou cremes, óleos e um laser que doeu e não resolveu.</div>
-        <div class="tp" hidden>Pesquisa muito no Instagram, salva antes e depois, lê comentários. Só chama no WhatsApp quando já confia.</div>
+        <div class="tp" hidden>Pesquisa no Google e no Instagram, salva antes e depois, lê comentários. Só chama no WhatsApp quando já confia.</div>
         <div class="tp" hidden><em>“Estria antiga tem tratamento. Sem dor. E você vai ser acompanhada de perto.”</em></div></div>
       </article>
       <article class="pc">
@@ -901,7 +901,7 @@ const disc=$('#disc'),ihint=$('#ihint'),cv=$('#cv'),rvTxt=$('#rvTxt');
 
 /* ORIGEM */
 const story=$('#story');
-story.innerHTML=story.textContent.split(' ').map(w=>`<span class="w${['paciente.','missão.','profissão.'].includes(w)?' g':''}">${w}</span>`).join(' ');
+story.innerHTML=story.textContent.split(' ').map(w=>`<span class="w${['missão:','profissão,'].includes(w)?' g':''}">${w}</span>`).join(' ');
 const words=$$('#story .w');
 
 /* MERCADO */
@@ -1055,3 +1055,4 @@ tick();
 </script>
 </body>
 </html>
+
